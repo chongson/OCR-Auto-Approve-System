@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 debug_rois/
 venv/
+.vscode/
